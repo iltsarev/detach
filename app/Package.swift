@@ -22,8 +22,8 @@ let package = Package(
         .executable(name: "detach-state", targets: ["DetachState"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/sparkle-project/Sparkle", exact: "2.10.1"),
-        .package(url: "https://github.com/migueldeicaza/SwiftTerm", exact: "1.99.3"),
+        .package(url: "https://github.com/sparkle-project/Sparkle", exact: "2.11.0"),
+        .package(url: "https://github.com/migueldeicaza/SwiftTerm", exact: "1.99.6"),
     ],
     targets: [
         .target(name: "DetachKit"),
